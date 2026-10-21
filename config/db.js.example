@@ -1,0 +1,35 @@
+'use strict';
+
+const oracledb = require('oracledb');
+
+try {
+  oracledb.initOracleClient({ libDir: '/usr/lib/oracle/12.2/client64/lib' });
+} catch(e) {}
+
+oracledb.outFormat = oracledb.OUT_FORMAT_OBJECT;
+oracledb.autoCommit = true;
+
+const dbConfig = {
+  user: process.env.DB_USER,         // ex: 'dbo'
+  password: process.env.DB_PASS,     // ex: 'senha'
+  connectString: process.env.DB_CONNECT_STRING  // ex: '//host:1549/servico'
+};
+
+async function getConnection() {
+  return await oracledb.getConnection(dbConfig);
+}
+
+async function execute(sql, binds, opts) {
+  binds = binds || [];
+  opts = opts || {};
+  let conn;
+  try {
+    conn = await getConnection();
+    const result = await conn.execute(sql, binds, opts);
+    return result;
+  } finally {
+    if (conn) await conn.close();
+  }
+}
+
+module.exports = { getConnection, execute };

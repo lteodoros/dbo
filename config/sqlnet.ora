@@ -1,0 +1,6 @@
+
+# Timeout TCP (fase de connect) — hosts inacessíveis falham rapidamente
+TCP.CONNECT_TIMEOUT = 5
+
+# Timeout total de conexão Oracle Net (connect + autenticação)
+SQLNET.OUTBOUND_CONNECT_TIMEOUT = 10

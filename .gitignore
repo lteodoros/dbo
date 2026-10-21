@@ -1,0 +1,29 @@
+# dependências
+node_modules/
+
+# arquivos sensíveis
+config/auth.json
+config/ad.json
+config/ad-ca.pem
+config/db.js
+config/saml.json
+config/idp-cert.pem
+config/signing_*.pem
+config/server.key
+config/server.crt
+config/dbo-server.*
+config/sp-key.pem
+config/sp-cert.pem
+
+# logs
+*.log
+logs/
+npm-debug.log*
+
+# sistema operacional
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+CLAUDE.local.md

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8" ?><md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" ID="idjBbuF42VYqmvtPcRPhoV1KXe_Fw" entityID="https://loginhml.light.com.br:443/nidp/saml2/metadata"><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference URI="#idjBbuF42VYqmvtPcRPhoV1KXe_Fw">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+<ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>hQ9donmFwKrrdCd8D0a87jf0bTcKoHcamZ6nwjmZM+A=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue>
+B7VZlABQoGRefMIv5tpY7mE7X+kK3xsjyWXCkuhB3yzqPoKhvrfMC3gosQvFhdN71Y3bt7BYmFHP
+ARPiq4oyGawIDAz0mCFkK3kwRxec8IkFXpkTeHQmdQg0H3E4Z8DQQ3irLMwqlKVQTXEF1jBRyGn0
+sUZKKEVcjGZ23SBB5o6fWw4v0JpKDYOvpl9Y5eUE4SdqPCX7hRwD95OWYQ+M9BpELiyaSUT1B4ld
+4LqZgJN34UJK1zI2XOuhLmTWvrLRZ6ek/i7KUsoqah1By2wieTk/hXcxVjxGvtP/bQJDe/HtMVt2
+pCMeCxzww4omRgfcIqtXjK2G327y9H5gzs1Ihw==
+</ds:SignatureValue>
+<ds:KeyInfo>
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFQjCCBCqgAwIBAgIUP2/ang4eSwHcYh83qjQXPR6bvfcwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzdaFw0yNzEyMjExOTE1MzdaMEAxFTATBgNVBAMTDHRlc3Qtc2lnbmluZzEWMBQGA1UECxMN
+YWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEA4w+kXV7z4NbcGEx18lMkdGYjMiyUzrOTgaiPZJJLddVIOcaASLxW4L3xv0viguuvJkhI
+4UA3HWxA5QYv3JYuvttqj1d6FuY/8Mz0/WgHwhfPsw+SpqXRRF4fTin2KYUlNLC7+hp2KkRiXtsf
+rZD3w2b5SyaEZioIhOK96+JWLmD3i0JIxXcLqgM12hykQ9LzZ9p4XV5I+DaoqmXlaxzmIGHR0Dt4
+aiRAYmekF0ttgsH5+jzeVXkLIPOnQqvYomcMJoXSM20GKOUhRgwi3BxIIBC2+dJ0zraG6Iau2rw1
+fB7MU4PJelgZz1FRLqBtDHL8NbwVDyWIKT1ODYLBX/GJhQIDAQABo4ICPzCCAjswHQYDVR0OBBYE
+FJDRs3QVPqC5jDmb3UFHOwuv6z7jMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7MCkG
+A1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcBCQQB
+BIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDovL2Rl
+dmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEwLmh0
+bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIBAQIB
+AAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAAMBgw
+EAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgECAgIA
+/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVixoEw
+GDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAAAwkA
+gAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqGSIb3
+DQEBCwUAA4IBAQB3AoArXHqnH7O6ioKg20vdAVqnfyPYm/Yv6v9ngGIGT3E0Z3fV25Z74TSjh0eG
+eklU30RAVVVQPrCrnn5k1iuf07pcxBjtuftzwCnkMOoikZ7lA5HJKl6+qwzIOra1/SG9KryTgUH3
+WixN8NxFnPrzq1oAurFWPZ9+CLCR8kQsEyJVAM+jmA6Vr9d636NBakpAF37ywhw/sxgCUyCe+G/I
+meA2n+LGoZYsqZxB/z40JOrGrMsrd6GwGG7HdWnpelqkVb5i4xEKqaXdURQw61ZE50DOZxKAbvZA
+URBZHIwSJrUtH73in08zb35EfwUMPg7zkHOMrWNN8dz2CGrAmbno
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+</ds:Signature>
+<md:AttributeAuthorityDescriptor ID="idZu4AtYvnI3J6lKnj4p08XsG-1Gs" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+<md:KeyDescriptor use="signing">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFQjCCBCqgAwIBAgIUP2/ang4eSwHcYh83qjQXPR6bvfcwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzdaFw0yNzEyMjExOTE1MzdaMEAxFTATBgNVBAMTDHRlc3Qtc2lnbmluZzEWMBQGA1UECxMN
+YWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEA4w+kXV7z4NbcGEx18lMkdGYjMiyUzrOTgaiPZJJLddVIOcaASLxW4L3xv0viguuvJkhI
+4UA3HWxA5QYv3JYuvttqj1d6FuY/8Mz0/WgHwhfPsw+SpqXRRF4fTin2KYUlNLC7+hp2KkRiXtsf
+rZD3w2b5SyaEZioIhOK96+JWLmD3i0JIxXcLqgM12hykQ9LzZ9p4XV5I+DaoqmXlaxzmIGHR0Dt4
+aiRAYmekF0ttgsH5+jzeVXkLIPOnQqvYomcMJoXSM20GKOUhRgwi3BxIIBC2+dJ0zraG6Iau2rw1
+fB7MU4PJelgZz1FRLqBtDHL8NbwVDyWIKT1ODYLBX/GJhQIDAQABo4ICPzCCAjswHQYDVR0OBBYE
+FJDRs3QVPqC5jDmb3UFHOwuv6z7jMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7MCkG
+A1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcBCQQB
+BIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDovL2Rl
+dmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEwLmh0
+bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIBAQIB
+AAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAAMBgw
+EAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgECAgIA
+/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVixoEw
+GDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAAAwkA
+gAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqGSIb3
+DQEBCwUAA4IBAQB3AoArXHqnH7O6ioKg20vdAVqnfyPYm/Yv6v9ngGIGT3E0Z3fV25Z74TSjh0eG
+eklU30RAVVVQPrCrnn5k1iuf07pcxBjtuftzwCnkMOoikZ7lA5HJKl6+qwzIOra1/SG9KryTgUH3
+WixN8NxFnPrzq1oAurFWPZ9+CLCR8kQsEyJVAM+jmA6Vr9d636NBakpAF37ywhw/sxgCUyCe+G/I
+meA2n+LGoZYsqZxB/z40JOrGrMsrd6GwGG7HdWnpelqkVb5i4xEKqaXdURQw61ZE50DOZxKAbvZA
+URBZHIwSJrUtH73in08zb35EfwUMPg7zkHOMrWNN8dz2CGrAmbno
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#tripledes-cbc"/>
+</md:KeyDescriptor>
+<md:KeyDescriptor use="encryption">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFRTCCBC2gAwIBAgIUNyAC3OZk/KvZwjGmGIMcfBeyUpAwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzhaFw0yNzEyMjExOTE1MzhaMEMxGDAWBgNVBAMTD3Rlc3QtZW5jcnlwdGlvbjEWMBQGA1UE
+CxMNYWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEA1cGSl5iEGbuHX1mHtwwzjc7+PZzWTyEnSxkfejFr9AAilshxfqWJYmfiqgDi1iOx
+glwESytukXJnAJcsBDczQQuOrUzKeTNi0UM917vds8Im2IiqNsNQ22YFl0Q/y8OttQ5QRN3IRoOf
+XymeqgOY/zGv042hSwXQhTtU2aa5SSGyZfhzLC9jvmM9eMdYGTjsakJ/HwT4tUDXmjkir5e0Pd0R
+aD02F714DYRWINXLZkiwU+gO48YoJPK6Qsk1Cl4z86MCHuzSYvb6X+/9UDZaLzKnH2FtdU61UiHM
+38mE7ASnJlDaRq19EJa/LslDOfgZz0PsIFHUCdHT+gATKQGJowIDAQABo4ICPzCCAjswHQYDVR0O
+BBYEFG9Y0/wrzI32GalQS9JHQdp1yVFTMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7
+MCkGA1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcB
+CQQBBIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDov
+L2RldmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEw
+Lmh0bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIB
+AQIBAAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAA
+MBgwEAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgEC
+AgIA/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVi
+xoEwGDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAA
+AwkAgAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqG
+SIb3DQEBCwUAA4IBAQCdpNwbirN8qreFGUabzJ/UPDsg7KKTy7ghqh5+MVXrGMFpAOcaoA6pxIxo
+JMnZ9/OfnzNzfbrMi0u+0kgYmKCs9lvtvjA/6K77q/Rz5TSimDqE1gEFcwqbyP9O4T6CzAd9CTB9
+HgcDFlGV7yJ75pPJrNw8jPgaYGguuoMWZ+M6rvJPjwFaR8uhtzQAxoFlXJNFYokO/mVH1ruWxp2Q
+eh2509ic30i0gwImJGg0mNCAulwycr/GzsMJdDDMyGVRbnUlyjrThCEaFTkq+qAdujOH/652fOzO
+8Evvx18sJ1/eTNsyRLOhvxDxY/tWukX067IG+xRALINFRTFZwKqfkXvO
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"/>
+</md:KeyDescriptor>
+<md:AttributeService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap"/>
+<md:AssertionIDRequestService Binding="urn:oasis:names:tc:SAML:2.0:bindings:URI" Location="https://loginhml.light.com.br:443/nidp/saml2/assertion"/>
+<md:AssertionIDRequestService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap"/>
+</md:AttributeAuthorityDescriptor>
+<md:IDPSSODescriptor ID="idtppEqiIQXbAPr3pxeoKZPsAGBeE" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+<md:KeyDescriptor use="signing">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFQjCCBCqgAwIBAgIUP2/ang4eSwHcYh83qjQXPR6bvfcwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzdaFw0yNzEyMjExOTE1MzdaMEAxFTATBgNVBAMTDHRlc3Qtc2lnbmluZzEWMBQGA1UECxMN
+YWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEA4w+kXV7z4NbcGEx18lMkdGYjMiyUzrOTgaiPZJJLddVIOcaASLxW4L3xv0viguuvJkhI
+4UA3HWxA5QYv3JYuvttqj1d6FuY/8Mz0/WgHwhfPsw+SpqXRRF4fTin2KYUlNLC7+hp2KkRiXtsf
+rZD3w2b5SyaEZioIhOK96+JWLmD3i0JIxXcLqgM12hykQ9LzZ9p4XV5I+DaoqmXlaxzmIGHR0Dt4
+aiRAYmekF0ttgsH5+jzeVXkLIPOnQqvYomcMJoXSM20GKOUhRgwi3BxIIBC2+dJ0zraG6Iau2rw1
+fB7MU4PJelgZz1FRLqBtDHL8NbwVDyWIKT1ODYLBX/GJhQIDAQABo4ICPzCCAjswHQYDVR0OBBYE
+FJDRs3QVPqC5jDmb3UFHOwuv6z7jMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7MCkG
+A1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcBCQQB
+BIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDovL2Rl
+dmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEwLmh0
+bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIBAQIB
+AAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAAMBgw
+EAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgECAgIA
+/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVixoEw
+GDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAAAwkA
+gAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqGSIb3
+DQEBCwUAA4IBAQB3AoArXHqnH7O6ioKg20vdAVqnfyPYm/Yv6v9ngGIGT3E0Z3fV25Z74TSjh0eG
+eklU30RAVVVQPrCrnn5k1iuf07pcxBjtuftzwCnkMOoikZ7lA5HJKl6+qwzIOra1/SG9KryTgUH3
+WixN8NxFnPrzq1oAurFWPZ9+CLCR8kQsEyJVAM+jmA6Vr9d636NBakpAF37ywhw/sxgCUyCe+G/I
+meA2n+LGoZYsqZxB/z40JOrGrMsrd6GwGG7HdWnpelqkVb5i4xEKqaXdURQw61ZE50DOZxKAbvZA
+URBZHIwSJrUtH73in08zb35EfwUMPg7zkHOMrWNN8dz2CGrAmbno
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#tripledes-cbc"/>
+</md:KeyDescriptor>
+<md:KeyDescriptor use="encryption">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFRTCCBC2gAwIBAgIUNyAC3OZk/KvZwjGmGIMcfBeyUpAwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzhaFw0yNzEyMjExOTE1MzhaMEMxGDAWBgNVBAMTD3Rlc3QtZW5jcnlwdGlvbjEWMBQGA1UE
+CxMNYWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEA1cGSl5iEGbuHX1mHtwwzjc7+PZzWTyEnSxkfejFr9AAilshxfqWJYmfiqgDi1iOx
+glwESytukXJnAJcsBDczQQuOrUzKeTNi0UM917vds8Im2IiqNsNQ22YFl0Q/y8OttQ5QRN3IRoOf
+XymeqgOY/zGv042hSwXQhTtU2aa5SSGyZfhzLC9jvmM9eMdYGTjsakJ/HwT4tUDXmjkir5e0Pd0R
+aD02F714DYRWINXLZkiwU+gO48YoJPK6Qsk1Cl4z86MCHuzSYvb6X+/9UDZaLzKnH2FtdU61UiHM
+38mE7ASnJlDaRq19EJa/LslDOfgZz0PsIFHUCdHT+gATKQGJowIDAQABo4ICPzCCAjswHQYDVR0O
+BBYEFG9Y0/wrzI32GalQS9JHQdp1yVFTMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7
+MCkGA1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcB
+CQQBBIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDov
+L2RldmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEw
+Lmh0bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIB
+AQIBAAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAA
+MBgwEAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgEC
+AgIA/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVi
+xoEwGDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAA
+AwkAgAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqG
+SIb3DQEBCwUAA4IBAQCdpNwbirN8qreFGUabzJ/UPDsg7KKTy7ghqh5+MVXrGMFpAOcaoA6pxIxo
+JMnZ9/OfnzNzfbrMi0u+0kgYmKCs9lvtvjA/6K77q/Rz5TSimDqE1gEFcwqbyP9O4T6CzAd9CTB9
+HgcDFlGV7yJ75pPJrNw8jPgaYGguuoMWZ+M6rvJPjwFaR8uhtzQAxoFlXJNFYokO/mVH1ruWxp2Q
+eh2509ic30i0gwImJGg0mNCAulwycr/GzsMJdDDMyGVRbnUlyjrThCEaFTkq+qAdujOH/652fOzO
+8Evvx18sJ1/eTNsyRLOhvxDxY/tWukX067IG+xRALINFRTFZwKqfkXvO
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"/>
+</md:KeyDescriptor>
+<md:ArtifactResolutionService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap" index="0" isDefault="true"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/slo" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/slo_return"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/slo" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/slo_return"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/rni" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/rni_return"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/rni" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/rni_return"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap"/>
+<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat>
+<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
+<md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/sso"/>
+<md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/sso"/>
+<md:NameIDMappingService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/soap"/>
+</md:IDPSSODescriptor>
+<md:SPSSODescriptor ID="idjwqChOw5PHSh3SqLE8Nfc2aPGVg" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+<md:KeyDescriptor use="signing">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFQjCCBCqgAwIBAgIUP2/ang4eSwHcYh83qjQXPR6bvfcwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzdaFw0yNzEyMjExOTE1MzdaMEAxFTATBgNVBAMTDHRlc3Qtc2lnbmluZzEWMBQGA1UECxMN
+YWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEA4w+kXV7z4NbcGEx18lMkdGYjMiyUzrOTgaiPZJJLddVIOcaASLxW4L3xv0viguuvJkhI
+4UA3HWxA5QYv3JYuvttqj1d6FuY/8Mz0/WgHwhfPsw+SpqXRRF4fTin2KYUlNLC7+hp2KkRiXtsf
+rZD3w2b5SyaEZioIhOK96+JWLmD3i0JIxXcLqgM12hykQ9LzZ9p4XV5I+DaoqmXlaxzmIGHR0Dt4
+aiRAYmekF0ttgsH5+jzeVXkLIPOnQqvYomcMJoXSM20GKOUhRgwi3BxIIBC2+dJ0zraG6Iau2rw1
+fB7MU4PJelgZz1FRLqBtDHL8NbwVDyWIKT1ODYLBX/GJhQIDAQABo4ICPzCCAjswHQYDVR0OBBYE
+FJDRs3QVPqC5jDmb3UFHOwuv6z7jMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7MCkG
+A1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcBCQQB
+BIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDovL2Rl
+dmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEwLmh0
+bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIBAQIB
+AAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAAMBgw
+EAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgECAgIA
+/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVixoEw
+GDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAAAwkA
+gAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqGSIb3
+DQEBCwUAA4IBAQB3AoArXHqnH7O6ioKg20vdAVqnfyPYm/Yv6v9ngGIGT3E0Z3fV25Z74TSjh0eG
+eklU30RAVVVQPrCrnn5k1iuf07pcxBjtuftzwCnkMOoikZ7lA5HJKl6+qwzIOra1/SG9KryTgUH3
+WixN8NxFnPrzq1oAurFWPZ9+CLCR8kQsEyJVAM+jmA6Vr9d636NBakpAF37ywhw/sxgCUyCe+G/I
+meA2n+LGoZYsqZxB/z40JOrGrMsrd6GwGG7HdWnpelqkVb5i4xEKqaXdURQw61ZE50DOZxKAbvZA
+URBZHIwSJrUtH73in08zb35EfwUMPg7zkHOMrWNN8dz2CGrAmbno
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#tripledes-cbc"/>
+</md:KeyDescriptor>
+<md:KeyDescriptor use="encryption">
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFRTCCBC2gAwIBAgIUNyAC3OZk/KvZwjGmGIMcfBeyUpAwDQYJKoZIhvcNAQELBQAwMzEaMBgG
+A1UECxMRT3JnYW5pemF0aW9uYWwgQ0ExFTATBgNVBAoUDEhJRE0yOVZfVFJFRTAeFw0yNTEyMjEx
+OTE1MzhaFw0yNzEyMjExOTE1MzhaMEMxGDAWBgNVBAMTD3Rlc3QtZW5jcnlwdGlvbjEWMBQGA1UE
+CxMNYWNjZXNzTWFuYWdlcjEPMA0GA1UEChMGbm92ZWxsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
+MIIBCgKCAQEA1cGSl5iEGbuHX1mHtwwzjc7+PZzWTyEnSxkfejFr9AAilshxfqWJYmfiqgDi1iOx
+glwESytukXJnAJcsBDczQQuOrUzKeTNi0UM917vds8Im2IiqNsNQ22YFl0Q/y8OttQ5QRN3IRoOf
+XymeqgOY/zGv042hSwXQhTtU2aa5SSGyZfhzLC9jvmM9eMdYGTjsakJ/HwT4tUDXmjkir5e0Pd0R
+aD02F714DYRWINXLZkiwU+gO48YoJPK6Qsk1Cl4z86MCHuzSYvb6X+/9UDZaLzKnH2FtdU61UiHM
+38mE7ASnJlDaRq19EJa/LslDOfgZz0PsIFHUCdHT+gATKQGJowIDAQABo4ICPzCCAjswHQYDVR0O
+BBYEFG9Y0/wrzI32GalQS9JHQdp1yVFTMB8GA1UdIwQYMBaAFCZN0+RVxdZOWS9maAaFDKMQStM7
+MCkGA1UdEQQiMCCHBAoDVmmCGEhJRE0yOVYuZ3J1cG9saWdodC5sb2NhbDCCAcwGC2CGSAGG+DcB
+CQQBBIIBuzCCAbcEAgEAAQH/Ex1Ob3ZlbGwgU2VjdXJpdHkgQXR0cmlidXRlKHRtKRZDaHR0cDov
+L2RldmVsb3Blci5ub3ZlbGwuY29tL3JlcG9zaXRvcnkvYXR0cmlidXRlcy9jZXJ0YXR0cnNfdjEw
+Lmh0bTCCAUigGgEBADAIMAYCAQECAUYwCDAGAgEBAgEKAgFpoRoBAQAwCDAGAgEBAgEAMAgwBgIB
+AQIBAAIBAKIGAgEXAQH/o4IBBKBYAgECAgIA/wIBAAMNAIAAAAAAAAAAAAAAAAMJAIAAAAAAAAAA
+MBgwEAIBAAIIf/////////8BAQACBAbw30gwGDAQAgEAAgh//////////wEBAAIEBvDfSKFYAgEC
+AgIA/wIBAAMNAEAAAAAAAAAAAAAAAAMJAEAAAAAAAAAAMBgwEAIBAAIIf/////////8BAQACBAVi
+xoEwGDAQAgEAAgh//////////wEBAAIEBWLGgaJOMEwCAQICAQACAgD/Aw0AgAAAAAAAAAAAAAAA
+AwkAgAAAAAAAAAAwEjAQAgEAAgh//////////wEBADASMBACAQACCH//////////AQEAMA0GCSqG
+SIb3DQEBCwUAA4IBAQCdpNwbirN8qreFGUabzJ/UPDsg7KKTy7ghqh5+MVXrGMFpAOcaoA6pxIxo
+JMnZ9/OfnzNzfbrMi0u+0kgYmKCs9lvtvjA/6K77q/Rz5TSimDqE1gEFcwqbyP9O4T6CzAd9CTB9
+HgcDFlGV7yJ75pPJrNw8jPgaYGguuoMWZ+M6rvJPjwFaR8uhtzQAxoFlXJNFYokO/mVH1ruWxp2Q
+eh2509ic30i0gwImJGg0mNCAulwycr/GzsMJdDDMyGVRbnUlyjrThCEaFTkq+qAdujOH/652fOzO
+8Evvx18sJ1/eTNsyRLOhvxDxY/tWukX067IG+xRALINFRTFZwKqfkXvO
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<md:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"/>
+</md:KeyDescriptor>
+<md:ArtifactResolutionService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/spsoap" index="0" isDefault="true"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/spslo" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/spslo_return"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/spslo" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/spslo_return"/>
+<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/spsoap"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/sprni" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/sprni_return"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/sprni" ResponseLocation="https://loginhml.light.com.br:443/nidp/saml2/sprni_return"/>
+<md:ManageNameIDService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://loginhml.light.com.br:443/nidp/saml2/spsoap"/>
+<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</md:NameIDFormat>
+<md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
+<md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://loginhml.light.com.br:443/nidp/saml2/spassertion_consumer" index="0" isDefault="true"/>
+<md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://loginhml.light.com.br:443/nidp/saml2/spassertion_consumer" index="1"/>
+<md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Artifact" Location="https://loginhml.light.com.br:443/nidp/saml2/spassertion_consumer" index="2"/>
+</md:SPSSODescriptor>
+<md:Organization>
+<md:OrganizationName xml:lang="en">Light</md:OrganizationName>
+<md:OrganizationDisplayName xml:lang="en">Light</md:OrganizationDisplayName>
+<md:OrganizationURL xml:lang="en">https://loginhml.light.com.br</md:OrganizationURL>
+</md:Organization>
+<md:ContactPerson contactType="other">
+<md:Company/>
+<md:GivenName/>
+<md:SurName/>
+<md:EmailAddress/>
+<md:TelephoneNumber/>
+</md:ContactPerson>
+</md:EntityDescriptor>

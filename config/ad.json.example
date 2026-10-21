@@ -1,0 +1,36 @@
+{
+  "_comentario": "Configuracao do Active Directory (LDAP). Copie para config/ad.json e preencha. NAO versionar config/ad.json.",
+
+  "url": "ldap://grupolight.local:389",
+  "_url_hint": "TESTE INICIAL (sem criptografia): ldap://grupolight.local:389. PRODUCAO (recomendado, criptografado): troque por ldaps://<HOST>:636 e veja _ldaps_producao abaixo. Se o DNS do dominio der timeout, aponte para um DC especifico (ex.: ldap://dc01.grupolight.local:389).",
+
+  "_ldaps_producao": "Para migrar ao canal seguro, altere apenas a linha url para: ldaps://<HOST>:636 (ex.: ldaps://grupolight.local:636 ou ldaps://dc01.grupolight.local:636). Nenhuma outra mudanca no codigo e necessaria. Mantenha tlsRejectUnauthorized=true; use false SO temporariamente se o certificado do DC for self-signed/nao confiavel pela maquina.",
+
+  "searchBase": "DC=grupolight,DC=local",
+  "_searchBase_hint": "Base de busca do dominio (DN raiz). Ajuste conforme o dominio real.",
+
+  "domainSuffix": "@grupolight.local",
+  "_domainSuffix_hint": "Sufixo UPN usado para montar o login quando o usuario digita so o ID de rede (usuario -> usuario@grupolight.local).",
+
+  "loginAttribute": "sAMAccountName",
+  "_loginAttribute_hint": "Atributo pelo qual o usuario e localizado na busca. Padrao AD: sAMAccountName.",
+
+  "emailAttribute": "mail",
+  "nomeAttribute": "displayName",
+  "grupoAttribute": "memberOf",
+
+  "bindDN": "",
+  "bindPassword": "",
+  "_bind_hint": "Conta de servico (opcional) usada so para a BUSCA de atributos. Se vazio, a busca e feita com a propria conexao autenticada do usuario (self-read). Ex.: CN=svc_dbo,OU=Servicos,DC=grupolight,DC=local",
+
+  "tlsRejectUnauthorized": true,
+  "_tls_hint": "So vale para ldaps://. Deixe true em producao; use false apenas para testar com certificado self-signed.",
+
+  "tlsSecurityLevel": 0,
+  "_tlsSecurityLevel_hint": "Opcional, so ldaps://. Baixa o security level do OpenSSL para aceitar certificado de DC com chave fraca (erro 'EE certificate key too weak', tipico de RSA 1024). 0 = sem restricao. REMOVA esta chave quando o certificado do DC for reemitido com >=2048 bits.",
+
+  "caPath": "config/ad-ca.pem",
+  "_caPath_hint": "Opcional, so ldaps://. Caminho (relativo a raiz do app) para o PEM da CA interna que emitiu o certificado do DC. Resolve 'unable to get local issuer certificate'. Pode conter a cadeia completa (SubCA + Root) concatenada. Deixe vazio/ausente para usar o truststore do SO. Mantenha tlsRejectUnauthorized=true ao usar.",
+
+  "timeout": 10000
+}

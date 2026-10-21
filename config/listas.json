@@ -1,0 +1,54 @@
+{
+  "characterset": [
+    "AL32UTF8",
+    "UTF8",
+    "WE8ISO8859P1",
+    "WE8ISO8859P15",
+    "WE8MSWIN1252"
+  ],
+  "storage": [
+    "ASM",
+    "FILE_SYSTEM",
+    "ACFS"
+  ],
+  "ambiente": [
+    {"nome": "PRD", "infixo": ["px", "prd"]},
+    {"nome": "HML", "infixo": ["hx", "hml"]},
+    {"nome": "DEV", "infixo": ["dx", "dev"]},
+    {"nome": "QA",  "infixo": ["qas"]},
+    {"nome": "TST", "infixo": ["tst"]}
+  ],
+  "plataforma": [
+    "UNIX",
+    "WINDOWS"
+  ],
+  "empresa": [
+    "Light SESA",
+    "Light SA",
+    "Light ENERGIA",
+    "Light COM"
+  ],
+  "site": [
+    {"nome": "MFL", "networks": ["10.3.0.0/16"]},
+    {"nome": "ELEA", "networks": ["10.25.0.0/16"]},
+    {"nome": "Usina FONTES", "networks": ["10.5.0.0/16"]},
+    {"nome": "USINA1", "networks": ["10.172.0.0/16", "10.3.0.0/16"]},
+    {"nome": "USINA2", "networks": ["10.135.0.0/16"]}
+  ],
+  "tipo_usuario": [
+    "BANCO DE DADOS",
+    "COLABORADOR",
+    "SISTEMA OPERACIONAL",
+    "TERCEIRO"
+  ],
+  "log_mode": [
+    "ARCHIVELOG",
+    "NOARCHIVELOG"
+  ],
+  "tipo_software": [
+    "BANCO DE DADOS",
+    "SISTEMA OPERACIONAL"
+  ],
+  "Administrador": ["6012605", "renato.cavalcante@light.com.br", "4012605", "lucas.teodoro@light.com.br"],
+  "DBA": ["4013720", "paulo.junior6@light.com.br"]
+}
