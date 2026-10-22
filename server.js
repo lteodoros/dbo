@@ -73,6 +73,16 @@ app.use('/api',             require('./routes/base'));
 app.use('/api/visao',       require('./routes/visao'));
 app.use('/api/monitoracao', require('./routes/monitoracao'));
 
+// chat (LLM local): isolado — se faltar dependência (openai/zod) ou houver erro de
+// carga, apenas a rota de chat é desativada; o restante do inventário continua no ar.
+try {
+  app.use('/api/chat', require('./routes/chat'));
+} catch (e) {
+  logger.error('startup', 'Rota /api/chat desativada — ' + e.message, {
+    Dica: 'rodar `npm install` para instalar openai e zod'
+  });
+}
+
 // rotas CRUD
 const ent = require('./routes/entities');
 app.use('/api/racs',            ent.rac);

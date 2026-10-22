@@ -158,7 +158,7 @@ function navigate(page) {
   document.querySelectorAll('.nav-item').forEach(el => el.classList.toggle('active', el.dataset.page === page));
   const titles = {
     dashboard: 'Dashboard', inventario: 'Inventário', descoberta: 'Descoberta de Bancos',
-    monitoracao: 'Monitoração', operacao: 'Operação',
+    monitoracao: 'Monitoração', operacao: 'Operação', chat: 'Assistente',
     bancos: 'Bancos de Dados', instancias: 'Instâncias',
     servidores: 'Servidores', racs: 'RACs / Clusters', pdbs: 'PDBs',
     acessos: 'Acessos', auditoria: 'Auditoria',
@@ -171,7 +171,8 @@ function navigate(page) {
     descoberta,
     inventario,
     monitoracao,
-    operacao
+    operacao,
+    chat
   };
   if (pages[page]) pages[page]();
   else document.getElementById('page').innerHTML = '<p style="padding:32px;color:var(--text3)">Em breve.</p>';
@@ -3911,6 +3912,115 @@ async function _monChecar() {
     if (b1) { b1.disabled = false; b1.textContent = '▶ Verificar Agora'; }
     if (b2) b2.style.display = 'none';
     _monOcultarProgresso();
+  }
+}
+
+// ══════════════════════════════════════════════════════════════
+// ASSISTENTE (chat com LLM local via POST /api/chat)
+// ══════════════════════════════════════════════════════════════
+
+let _chatEnviando = false;
+
+function chat() {
+  const page = document.getElementById('page');
+  page.innerHTML = `
+    <div class="card" style="display:flex;flex-direction:column;height:calc(100vh - 150px)">
+      <div class="table-header">
+        <h2>Assistente <span style="font-size:12px;font-weight:500;color:var(--text3)">· local · somente leitura</span></h2>
+      </div>
+      <div id="chat-log" style="flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px"></div>
+      <div style="border-top:1px solid var(--border);padding:12px 16px;display:flex;gap:10px;align-items:flex-end">
+        <textarea id="chat-input" rows="1" placeholder="Pergunte sobre o inventário…  (Enter envia, Shift+Enter quebra linha)"
+          style="flex:1;resize:none;max-height:120px;font-family:var(--font);font-size:14px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)"></textarea>
+        <button class="btn btn-primary" id="chat-send" onclick="_chatEnviar()">Enviar</button>
+      </div>
+    </div>`;
+
+  _chatAdd('assistant',
+    'Olá! Sou o assistente local do inventário. Posso localizar bancos e servidores e listar bancos por ambiente/empresa. Exemplos:' +
+    '<br>• Em qual servidor está o EPP?' +
+    '<br>• Liste os bancos de produção da Light SESA' +
+    '<br>• Quais bancos há no servidor brptlmdb01?');
+
+  const inp = document.getElementById('chat-input');
+  inp.addEventListener('input', function() {
+    inp.style.height = 'auto';
+    inp.style.height = Math.min(inp.scrollHeight, 120) + 'px';
+  });
+  inp.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); _chatEnviar(); }
+  });
+  inp.focus();
+}
+
+// adiciona um balão ao log e rola para o fim; retorna o elemento do balão
+function _chatAdd(role, html) {
+  const log = document.getElementById('chat-log');
+  if (!log) return null;
+  const ehUser = role === 'user';
+  const row = document.createElement('div');
+  row.style.cssText = 'display:flex;' + (ehUser ? 'justify-content:flex-end' : 'justify-content:flex-start');
+  const bubble = document.createElement('div');
+  bubble.style.cssText =
+    'max-width:88%;padding:10px 14px;border-radius:12px;font-size:13px;line-height:1.5;' +
+    (ehUser
+      ? 'background:var(--accent);color:#fff;border-bottom-right-radius:4px'
+      : 'background:var(--surface2);color:var(--text);border:1px solid var(--border);border-bottom-left-radius:4px;' +
+        // monoespaco + preservacao de espacos: mantem as colunas das tabelas alinhadas
+        "white-space:pre-wrap;font-family:'Courier New',var(--font-mono),monospace;overflow-x:auto");
+  bubble.innerHTML = html;
+  row.appendChild(bubble);
+  log.appendChild(row);
+  log.scrollTop = log.scrollHeight;
+  return bubble;
+}
+
+// escapa HTML e aplica um markdown mínimo (negrito e quebras de linha)
+function _chatFmt(txt) {
+  let s = String(txt == null ? '' : txt)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  s = s.replace(/\n/g, '<br>');
+  return s;
+}
+
+async function _chatEnviar() {
+  if (_chatEnviando) return;
+  const inp = document.getElementById('chat-input');
+  const pergunta = (inp.value || '').trim();
+  if (!pergunta) return;
+
+  _chatEnviando = true;
+  const send = document.getElementById('chat-send');
+  if (send) send.disabled = true;
+  inp.value = '';
+  inp.style.height = 'auto';
+
+  _chatAdd('user', _chatFmt(pergunta));
+  const pensando = _chatAdd('assistant',
+    '<span class="spinner" style="width:14px;height:14px;display:inline-block;vertical-align:middle"></span> ' +
+    '<span style="color:var(--text3)">Consultando…</span>');
+
+  try {
+    const r = await fetch('/api/chat', {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({ pergunta })
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || ('HTTP ' + r.status));
+    if (pensando) {
+      pensando.innerHTML = _chatFmt(data.resposta || '(resposta vazia)');
+      if (data.correlationId) pensando.title = 'correlationId: ' + data.correlationId;
+    }
+  } catch (e) {
+    if (pensando) pensando.innerHTML = '<span style="color:var(--danger)">⚠ ' + _chatFmt(e.message) + '</span>';
+  } finally {
+    _chatEnviando = false;
+    if (send) send.disabled = false;
+    const log = document.getElementById('chat-log');
+    if (log) log.scrollTop = log.scrollHeight;
+    if (inp) inp.focus();
   }
 }
 
