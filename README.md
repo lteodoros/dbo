@@ -5,7 +5,7 @@ Sistema web de inventário de ativos Oracle desenvolvido para DBAs.
 ## Stack
 
 - **Backend:** Node.js 10+ / Express
-- **Banco de dados:** Oracle Database 11g
+- **Banco de dados:** Oracle Database
 - **Frontend:** HTML5 / CSS / JavaScript (SPA)
 - **Autenticação:** LDAP / Active Directory
 
