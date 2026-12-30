@@ -51,4 +51,3 @@ Acesse: http://localhost:3000
 
 ## Licença
 
-Uso interno — OI/VTAL/NIO.
